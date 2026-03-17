@@ -4,7 +4,6 @@ body {
   min-height: 100vh;
   font-family: Arial, sans-serif;
   color: #39ff14;
-  background: url("C:/Users/madhu/Downloads/background image.jpg") no-repeat center center;
   background-size: cover;
   background-color: rgba(0, 0, 0, 0.6); /* dark overlay */
   background-blend-mode: darken;
