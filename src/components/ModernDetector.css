@@ -1,0 +1,274 @@
+/* ModernDetector.css */
+
+/* Container */
+.detector-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  color: #d4f7d4;
+}
+
+/* Card */
+.detector-card {
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(57, 255, 20, 0.3);
+}
+
+/* Title */
+.detector-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.detector-button {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #000;
+  background: #39ff14;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(57, 255, 20, 0.4);
+}
+
+.detector-button:hover {
+  background: linear-gradient(45deg, #00ff00, #00cc00);
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* Input form */
+.input-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.input-form label {
+  font-weight: bold;
+}
+
+.input-form input,
+.input-form select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #39ff14;
+  background: rgba(0,0,0,0.5);
+  color: #d4f7d4;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input-form input:focus,
+.input-form select:focus {
+  border-color: #00ff00;
+  box-shadow: 0 0 8px #39ff14;
+}
+
+/* Result card */
+.result-card {
+  margin-top: 25px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 10px;
+  padding: 15px 20px;
+  border: 1px solid #39ff14;
+  text-align: center;
+}
+/* Button */
+.detector-button {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #000;
+  background: #39ff14;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(57, 255, 20, 0.4);
+}
+
+/* Hover glow effect */
+.detector-button:hover {
+  background: linear-gradient(45deg, #00ff00, #00cc00);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(57, 255, 20, 0.7);
+}
+
+/* Ripple effect on click */
+.detector-button::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(0);
+  border-radius: 10px;
+  transition: transform 0.4s, opacity 0.6s;
+}
+
+.detector-button:active::after {
+  transform: scale(2);
+  opacity: 0;
+  transition: 0s;
+}
+/* Input form fields */
+.input-form input,
+.input-form select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #39ff14;
+  background: rgba(0,0,0,0.5);
+  color: #d4f7d4;
+  outline: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Focus animation */
+.input-form input:focus,
+.input-form select:focus {
+  border-color: #00ff00;
+  box-shadow: 0 0 10px #39ff14, 0 0 20px #00ff00;
+  transform: scale(1.02);
+}
+
+/* Option hover in select dropdown */
+.input-form select option:hover {
+  background-color: rgba(57, 255, 20, 0.2);
+  color: #39ff14;
+}
+/* Container for the select (if needed) */
+.select-container {
+  position: relative;
+  width: 100%;
+  max-width: 300px; /* adjust size */
+  margin: 15px auto;
+}
+
+/* The select itself */
+.select-container select {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: 2px solid #39ff14;
+  background: rgba(0,0,0,0.6);
+  color: #d4f7d4;
+  font-size: 1rem;
+  cursor: pointer;
+  appearance: none; /* remove default arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover and focus glow */
+.select-container select:hover,
+.select-container select:focus {
+  border-color: #00ff00;
+  box-shadow: 0 0 10px #39ff14, 0 0 20px #00ff00;
+  transform: scale(1.02);
+}
+
+/* Add custom arrow */
+.select-container::after {
+  content: '▼';
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #39ff14;
+  pointer-events: none;
+  font-size: 0.8rem;
+}
+
+/* Style each option (works in most browsers) */
+.select-container select option {
+  background: rgba(0,0,0,0.7);
+  color: #d4f7d4;
+  padding: 10px;
+}
+
+/* Hover for options (may vary by browser) */
+.select-container select option:hover {
+  background: #39ff14;
+  color: #000;
+}
+/* Floating labels and input containers */
+.input-container, .select-container {
+  position: relative;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 300px;
+}
+
+.input-container input,
+.select-container select {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 2px solid #39ff14;
+  background: rgba(0,0,0,0.6);
+  color: #d4f7d4;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Floating label effect */
+.floating-label {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #39ff14;
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+/* Move label on focus or if input has value */
+.input-container input:focus + .floating-label,
+.input-container input:not(:placeholder-shown) + .floating-label,
+.select-container select:focus + .floating-label,
+.select-container select:not([value=""]) + .floating-label {
+  top: -10px;
+  font-size: 0.8rem;
+  color: #00ff00;
+}
+
+/* Focus glow */
+.input-container input:focus,
+.select-container select:focus {
+  border-color: #00ff00;
+  box-shadow: 0 0 10px #39ff14, 0 0 20px #00ff00;
+  transform: scale(1.02);
+}
+
+/* Custom select arrow */
+.select-container::after {
+  content: '▼';
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #39ff14;
+  pointer-events: none;
+  font-size: 0.8rem;
+}

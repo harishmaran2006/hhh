@@ -1,13 +1,15 @@
+/* Base dark background with image */
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #39ff14;
+  background: url("C:/Users/madhu/Downloads/background image.jpg") no-repeat center center;
+  background-size: cover;
+  background-color: rgba(0, 0, 0, 0.6); /* dark overlay */
+  background-blend-mode: darken;
+  overflow-x: hidden; /* prevent horizontal scroll */
+  overflow-y: auto;   /* allow vertical scroll */
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
+/* Remove everything else: no body::before or body::after */
