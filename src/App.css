@@ -7,7 +7,7 @@ body {
   overflow-x: hidden;
 
   /* Background image with dark overlay */
-  background: url("C:/Users/madhu/Downloads/background image.jpg") no-repeat center center;
+  
   background-size: cover;
   background-color: rgba(0, 0, 0, 0.6);
   background-blend-mode: darken;
